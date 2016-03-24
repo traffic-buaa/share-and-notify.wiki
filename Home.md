@@ -28,7 +28,7 @@ API前缀 10.2.28.83
 
 # （2）道路ID查询 #
 **Request**： 
->     -path：/api/roads/information  
+>     -path：/api/cars/roadinf  
 >     -Method:Get  
 >     -headers:  
 >             begin_time 查询起始时间  
